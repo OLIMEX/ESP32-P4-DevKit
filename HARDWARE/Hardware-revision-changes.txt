@@ -4,10 +4,31 @@ Minor revisions (e.g. C1, C2, C3) are revisions that use the same PCB as major b
 
 Major changes between board revisions of ESP32-P4-DevKit:
 
+Hardware revision F
+---
+Changes in preparation for new silicon revision of chip
+
+1. Added support for pin 54 changed from NC to VDD_HP_1; R35 changed from NA(0R/R0402) to 0R/R0402, and C30 from NA(100nF/10V/20%/X5R/C0402) to 100nF/10V/20%/X5R/C0402.
+2. "A 1 MΩ resistor has been removed from the USB_DP pin." - Added pads for R46, currently not placed NA(1M/R0402) at ESP32-P4 pin <50> DP, just in case, as per Espressif design.
+
+3. "Two 499 kΩ resistors and one 22 pF capacitor are added in the DCDC circuit." Changed:
+
+- R41, 10.5k/1%/R0402 changed to 499k/1%/R0402;
+- R42, 10.5k/1%/R0402 changed to 499k/1%/R0402;
+- C59, NA(120pF/50V/5%/C0G/C0402) changed to 22pF/50V/5%/C0G/C0402.
+
+4. FET1 and FET2 changed from IRLML6402TRPbF to IRLML6402TRPBF-JSM.
+
+Hardware revision E
+---
+Minor change
+
+1. Changed main power DC-DC with TLV62569PDDCR(SOT23-6)
+
 Hardware revision D1
 ---
 
-Iprovements to the perpetual reboot issue that some boards experience when erased.
+Improvements to the perpetual reboot issue that some boards experience when erased.
 
 1. U5 changed from TPS62A02ADRLR(SOT-563-6) to TLV62585PDRLR(SOT-563-6);
 2. C63 and C64 changed from 150pF/50V/2%/NP0/C0402 to NA(150pF/50V/2%/NP0/C0402);

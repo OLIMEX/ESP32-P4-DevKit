@@ -1,0 +1,9 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"R4,R12,R25,R15,R21,R16,R6,R28,R11,R1,R8,R19,R23,R24,R18,R31,R7,R9,R29,R5,R17,R10,R27,R2,R26,R3,R33,R14";"R_0.125W_PTH";28;"10K";;;
+2;"3.3V_LED1,5.0V_LED1";"LED_0603_KA";2;"LED/RED/0603";;;
+3;"R34,R35";"R_0.125W_PTH";2;"1K";;;
+4;"R32,R20,R13,R22";"R_0.125W_PTH";4;"220R";;;
+5;"R30";"R_0.125W_PTH";1;"22R";;;
+6;"FID3,FID2,FID1";"Fiducial1x3";3;"Fiducial";;;
+7;"RST1";"YTS-A016-X";1;"YTS-A016-X";;;
+8;"EXT2,EXT1";"PN1x20";2;"HN1x20";;;
